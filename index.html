@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Dondza Aqui</title>
+  <style>
+    :root {
+      --azul: #1e3a6e;
+      --branco: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      background: var(--branco);
+      font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      padding: 24px;
+    }
+    .icone {
+      width: 160px;
+      height: 160px;
+      display: block;
+    }
+    .botao {
+      display: block;
+      width: 100%;
+      max-width: 320px;
+      padding: 18px 24px;
+      background: var(--azul);
+      color: var(--branco);
+      text-align: center;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: 700;
+      border-radius: 999px;
+    }
+    .botao:active { transform: scale(0.98); }
+    .botao:focus-visible { outline: 3px solid #8fb0ea; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <svg class="icone" viewBox="0 0 192 192" role="img" aria-label="Ícone do Dondza Aqui" xmlns="http://www.w3.org/2000/svg">
+    <rect width="192" height="192" rx="44" fill="#1e3a6e"/>
+    <!-- capelo -->
+    <path d="M50 70 L98 46 L146 70 L98 94 Z" fill="#ffffff"/>
+    <path d="M72 83 L72 99 Q98 114 124 99 L124 83 L98 96 Z" fill="#b9cdf0"/>
+    <!-- borla -->
+    <line x1="142" y1="72" x2="142" y2="96" stroke="#e0b341" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="142" cy="99" r="4" fill="#e0b341"/>
+    <!-- livro -->
+    <path d="M47 124 L95 132 L95 164 L47 154 Z" fill="#ffffff"/>
+    <path d="M97 132 L145 124 L145 154 L97 164 Z" fill="#dbe6fa"/>
+  </svg>
+
+  <!-- Troque LINK_DO_APK pelo link do arquivo .apk (ex.: GitHub Releases) -->
+  <a class="botao" href="LINK_DO_APK" download>Download</a>
+</body>
+</html>
